@@ -8,9 +8,9 @@
   <li>reviews</li>
   <Li>prices of different types of haircut</Li>
   <h3>Information about:</h3>
-  <p>Team</p>
+  <p>Dewan and his prices and cuts</p>
   <p>Portfolio</p>
-  <p>Services and for which person, from what I can see there are 4 different people</p>
+  <p>Services </p>
   <p>Appointments, but only for those who have an admin account, could make it public to let people see what time is free</p>
   
 </ul>
