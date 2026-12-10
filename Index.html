@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>hair dressing</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+/*this is where all the css goes if you add more add it to the end */
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    /* for the small white banner at the top */
+    .smallbanner {
+        height: 65px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 5%;
+        background: white;
+    }
+    /*k so this is the name in the top left corner on small banner */
+
+    .namethingy {
+        font-family: 'Pacifico', cursive;
+        font-size: 24px;
+    }
+  /*this iwll be navigation around the site when we have more done */
+    .navigation a {
+        color: #999;
+        margin-left: 25px;
+        font-size: 14px;
+        text-decoration: underline;
+    }
+
+    /* this is the hero banner (the banner with the imaghe and text
+    later this should be an imag of him and we will loose the h1 element as we willl just have it in th eimage*/
+    .hero {
+        height: 500px;
+        background-image: url("https://media.istockphoto.com/id/639607852/photo/hairstylist-serving-client-at-barber-shop.jpg?s=612x612&w=0&k=20&c=-kBoMs26KIX1Hl6uh_VLRHCtLxnLYyq9a0n7X8iu5MQ=");
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .hero h1 {
+        color: white;
+        font-family: 'Pacifico', cursive;
+        font-size: 48px;
+        font-weight: normal;
+        text-align: center;
+    }
+
+    /* the trims section */
+    .trims {
+        padding: 50px 5%;
+        text-align: center;
+    }
+
+    .trims h2 {
+        font-weight: normal;
+        font-size: 30px;
+        margin-bottom: 35px;
+    }
+    /*the images look better in rows so this is what this for idk how it looks on mobile so this may need tweaking */
+
+    .images {
+        display: flex;
+        gap: 25px;
+    }
+
+    .images img {
+        width: calc(33.33% - 17px);
+        height: 300px;
+        object-fit: cover;
+    }
+</style>
+
+
+</head>
+
+<body>
+<!--so this is the html code for the site where all the content actaully is -->
+<!-- if you want to add more put it in a div to keep it organised and add a class to link it to css-->
+<div class="smallbanner">
+    <div class="namethingy">Adam Low</div>
+
+    <div class="navigation">
+        <a href="#">MY CUTS</a>
+        <a href="#">FIND ME</a>
+        <a href="#">BOOK ME</a>
+    </div>
+</div>
+
+<div class="hero">
+    <h1>I care about your hair</h1>
+</div>
+<!-- the trims section
+feel free to change text from tirms to feel more proffesional-->
+
+<div class="trims">
+    <h2>MY TRIMS</h2>
+<!--theese ar eplaceholder images when we have images we will store them in github and just get them form there -->
+    <div class="images">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/PlaceholderLC.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/PlaceholderLC.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/PlaceholderLC.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original">
+    </div>
+</div>
+</body> 
+</html>
+
