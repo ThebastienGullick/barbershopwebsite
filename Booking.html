@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<!--yo this is V1 of the barber shop website still a lot to add like real images we want some seo navigation prices amd booking time which is the 
+hard part-->
+
+<html>
+<head>
+<title>Dewan's Barber site (demo)</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+/*this is where all the css goes if you add more add it to the end */
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    /* for the small white banner at the top */
+    .smallbanner {
+        height: 65px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 5%;
+        background: white;
+    }
+    /*k so this is the cc for the  name in the top left corner on small banner . */
+
+    .namethingy {
+        font-family: 'Pacifico', cursive;
+        font-size: 24px;
+    }
+  /*this is for what will be navigation around the site when we have more done */
+    .navigation a {
+        color: #999;
+        margin-left: 25px;
+        font-size: 14px;
+        text-decoration: underline;
+    }
+
+    /* this is for the hero banner (the banner with the image and text
+    later this should be an image of him and we will loose the h1 element as we will just have it in the image
+we will just store the images in the repositry*/
+    .hero {
+        height: 500px;
+        background-image: url("https://media.istockphoto.com/id/639607852/photo/hairstylist-serving-client-at-barber-shop.jpg?s=612x612&w=0&k=20&c=-kBoMs26KIX1Hl6uh_VLRHCtLxnLYyq9a0n7X8iu5MQ=");
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .hero h1 {
+        color: white;
+        font-family: 'Pacifico', cursive;
+        font-size: 48px;
+        font-weight: normal;
+        text-align: center;
+    }
+
+    /* the trims section */
+    .trims {
+        padding: 50px 5%;
+        text-align: center;
+    }
+
+    .trims h2 {
+        font-weight: normal;
+        font-size: 30px;
+        margin-bottom: 35px;
+    }
+    /*the images look better in rows so this is what this for idk how it looks on mobile so this may need tweaking */
+
+    .images {
+        display: flex;
+        gap: 25px;
+    }
+
+</head>  
+<body>
+
+  <h1 class="page-title">Book a Service</h1>
+
+  <main class="services">
+
+    <article class="service">
+      <div>
+        <h2 class="title">(£10 <span class="dot"></span>) Line up</h2>
+        <p class="details">15min</p>
+        <p class="tag">free (to book)</p>
+      </div>
+      <a class="book" href="#">Book</a>
+    </article>
+
+    <article class="service">
+      <div>
+        <h2 class="title">(£5 <span class="dot"></span>) Eyebrows</h2>
+        <p class="details">10min</p>
+        <p class="tag">free (to book)</p>
+      </div>
+      <a class="book" href="#">Book</a>
+    </article>
+
+    <article class="service">
+      <div>
+        <h2 class="title">(£40 <span class="dot"></span>) Restyle service (layering + haircut)</h2>
+        <p class="details">1h 35min &nbsp;&bull;&nbsp; 2 services</p>
+        <p class="tag">free (to book)</p>
+      </div>
+      <a class="book" href="#">Book</a>
+    </article>
+
+    <article class="service">
+      <div>
+        <h2 class="title">(£20 - £25 <span class="dot"></span>) Layers</h2>
+        <p class="details">35min - 50min</p>
+        <p class="tag">free (to book)</p>
+      </div>
+      <a class="book" href="#">Book</a>
+    </article>
+
+    <article class="service">
+      <div>
+        <h2 class="title">(£50 <span class="dot"></span>) The luxury grooming package</h2>
+        <p class="details">1h 45min &nbsp;&bull;&nbsp; 4 services</p>
+        <p class="tag">free (to book)</p>
+      </div>
+      <a class="book" href="#">Book</a>
+    </article>
+
+    <article class="service">
+      <div>
+        <h2 class="title">(£25 <span class="dot"></span>) Facial</h2>
+        <p class="details">35 min</p>
+        <p class="tag">free (to book)</p>
+      </div>
+      <a class="book" href="#">Book</a>
+    </article>
+
+    <article class="service">
+      <div>
+        <h2 class="title">(£5 <span class="dot"></span>) Hot Towel Service</h2>
+        <p class="details">10 min</p>
+        <p class="tag">free (to book)</p>
+      </div>
+      <a class="book" href="#">Book</a>
+    </article>
+
+    <article class="service">
+      <div>
+        <h2 class="title">(£50 <span class="dot"></span>) Bleach Buzz</h2>
+        <p class="details">1h 25min</p>
+        <p class="tag">free (to book)</p>
+      </div>
+      <a class="book" href="#">Book</a>
+    </article>
+
+    <article class="service">
+      <div>
+        <h2 class="title">(£27 <span class="dot"></span>) Hair and Beard</h2>
+        <p class="details">45 min</p>
+        <p class="tag">free (to book)</p>
+      </div>
+      <a class="book" href="#">Book</a>
+    </article>
+
+    <article class="service">
+      <div>
+        <h2 class="title">(£22 <span class="dot"></span>) Haircut</h2>
+        <p class="details"> 45 min</p>
+        <p class="tag">free (to book)</p>
+      </div>
+      <a class="book" href="#">Book</a>
+    </article>
+
+    <article class="service">
+      <div>
+        <h2 class="title">(£60 <span class="dot"></span>) Partial Perm - Consultation Required</h2>
+        <p class="details">1h 30min - 2h</p>
+        <p class="tag">free (to book)</p>
+      </div>
+      <a class="book" href="#">Book</a>
+    </article>
+
+    <article class="service">
+      <div>
+        <h2 class="title">(£50 <span class="dot"></span>) Ghost Roots - Consultation Required</h2>
+        <p class="details">1h 30min &nbsp;&bull;&nbsp; 4 services</p>
+        <p class="tag">free (to book)</p>
+      </div>
+      <a class="book" href="#">Book</a>
+    </article>
+      
+  </main>
+    
+</body>
+    
+<!-- End of the booking section, lwk just a bunch of copy and pasting and chagning it to math the price, time and name
+- Adam -->
+    
+<footer>
+    <!--its ll im going to bed ill make this later-->
+</footer>
+</body> 
+<!--thats it still a lot to do but good progress for like 2 and a bit hours-->
+</html we need to make location and booking, I did prices and services, just need an actual booking website>
+
