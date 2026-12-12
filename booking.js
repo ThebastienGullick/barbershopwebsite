@@ -1,6 +1,4 @@
 
-// THis is the booking page javascript 
-
 let currentDate = new Date();
 currentDate.setDate(1);
 
@@ -11,7 +9,6 @@ let selectedPrice = null;
 
 
 // booking page
-
 function nextPage(page) {
 
     if (page === 2 && (!selectedDate || !selectedTime)) {
@@ -25,23 +22,23 @@ function nextPage(page) {
     }
 
     if (page === 2) {
+
         document.getElementById("bookingDetails").innerText =
             selectedDate.toDateString() + " at " + selectedTime;
+
     }
 
     if (page === 3) {
 
-        document.getElementById("finalDate").innerText =
-            "Date: " + selectedDate.toDateString();
-
-        document.getElementById("finalTime").innerText =
-            "Time: " + selectedTime;
+        document.getElementById("finalDateTime").innerText =
+            selectedDate.toDateString() + " at " + selectedTime;
 
         document.getElementById("finalService").innerText =
             "Service: " + selectedService;
 
         document.getElementById("finalPrice").innerText =
-            "Total: £" + selectedPrice;
+            "£" + selectedPrice;
+
     }
 
     document.querySelectorAll(".booking-page").forEach(function(p) {
@@ -53,7 +50,7 @@ function nextPage(page) {
 }
 
 
-//calander
+// make calander
 
 function createCalendar() {
 
@@ -72,7 +69,7 @@ function createCalendar() {
 
     let firstDay = new Date(year, month, 1).getDay();
 
-    // Make Monday the first day
+    //to mak emonday first day
     firstDay = (firstDay + 6) % 7;
 
     let daysInMonth = new Date(year, month + 1, 0).getDate();
@@ -177,14 +174,14 @@ function changeMonth(amount) {
 }
 
 
-// times
+// time picker thingy
 
 function createTimes() {
 
     let times = document.getElementById("times");
 
     times.innerHTML = "";
-// hes 16 so i know theese will probably need tweaking and it iwll probably be different on different days
+
     let availableTimes = [
         "09:00",
         "10:00",
@@ -222,7 +219,8 @@ function createTimes() {
 }
 
 
-//service selection
+// select the service
+
 function selectService(card, service, price) {
 
     selectedService = service;
@@ -237,6 +235,6 @@ function selectService(card, service, price) {
 }
 
 
-// to start and create the calander
+// start the calander
 
 createCalendar();
