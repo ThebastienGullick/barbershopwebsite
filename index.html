@@ -325,89 +325,92 @@ feel free to change text from tirms to feel more proffesional-->
         </div>
 
 
-        <!-- 
+<!-- 
 2nd page chooses the service idk if this is needed also we coukd add an extra note section i think WE NEED TO ADD THAT-->
-        <div class="booking-page" id="page2">
 
-            <h3>Choose your service</h3>
+<div class="booking-page" id="page2">
 
-            <p id="bookingDetails"></p>
+    <h3>Choose your service</h3>
 
-            <div class="service-list" id="serviceList">
+    <p id="bookingDetails"></p>
 
-                <div class="service-card"
-                     onclick="selectService(this, 'Haircut', 20)">
+    <div class="service-list" id="serviceList">
 
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/PlaceholderLC.png">
+        <div class="service-card"
+             onclick="selectService(this, 'Haircut', 20)">
 
-                    <h3>haircut</h3>
-                    <p>£20</p>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/PlaceholderLC.png">
 
-                </div>
-
-                <div class="service-card"
-                     onclick="selectService(this, 'Skin Fade', 25)">
-
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/PlaceholderLC.png">
-
-                    <h3>skin fade</h3>
-                    <p>£25</p>
-
-                </div>
-
-                <div class="service-card"
-                     onclick="selectService(this, 'Haircut and Beard', 30)">
-
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/PlaceholderLC.png">
-
-                    <h3>haircut and beard</h3>
-                    <p>£30</p>
-
-                </div>
-
-            </div>
-
-            <button class="continue-button" onclick="nextPage(3)">
-                Book Appointment
-            </button>
-
-            <br>
-
-            <button onclick="nextPage(1)"
-                    style="border:none;background:none;cursor:pointer;margin-top:20px;">
-                ← back
-            </button>
+            <h3>haircut</h3>
+            <p>£20</p>
 
         </div>
 
+        <div class="service-card"
+             onclick="selectService(this, 'Skin Fade', 25)">
 
-        <!-- finak page saying comferemd and details -->
+            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/PlaceholderLC.png">
 
-        <div class="booking-page" id="page3">
-
-            <h2>All booked!</h2>
-
-            <p>You have succsefully booked an appointment!.</p>
-
-            <div class="booking-summary">
-
-                <h3>Booking details</h3>
-
-                <p id="finalDate"></p>
-                <p id="finalTime"></p>
-                <p id="finalService"></p>
-                <h3 id="finalPrice"></h3>
-
-            </div>
-
-            <p>Cheers for choosing Dewen!.</p>
-
-            <button class="continue-button"
-                    onclick="location.reload()">
-                Back to Home
-            </button>
+            <h3>skin fade</h3>
+            <p>£25</p>
 
         </div>
+
+        <div class="service-card"
+             onclick="selectService(this, 'Haircut and Beard', 30)">
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/PlaceholderLC.png">
+
+            <h3>haircut and beard</h3>
+            <p>£30</p>
+
+        </div>
+
+    </div>
+
+    <button class="continue-button" onclick="nextPage(3)">
+        Book Appointment
+    </button>
+
+    <br>
+
+    <button onclick="nextPage(1)"
+            style="border:none;background:none;cursor:pointer;margin-top:20px;">
+        ← back
+    </button>
+
+</div>
+
+<!-- final page saying confirmed and details -->
+
+<div class="booking-page" id="page3">
+
+    <h2>
+        <i class="fa-solid fa-circle-check"
+           style="color: rgb(99, 230, 190);"></i>
+        Successfully booked
+    </h2>
+
+    <ul style="list-style: none; padding: 0;">
+
+        <li><strong>Details:</strong></li>
+
+        <li id="finalDateTime"></li>
+
+        <li id="finalService"></li>
+
+    </ul>
+
+    <h3 id="finalPrice"></h3>
+
+    <button class="continue-button"
+            onclick="location.reload()">
+        Back to Home
+    </button>
+
+</div>
+
+
 
     </div>
 
