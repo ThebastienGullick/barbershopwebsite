@@ -1,4 +1,4 @@
-
+// the code for the booking system
 let currentDate = new Date();
 currentDate.setDate(1);
 
@@ -12,12 +12,12 @@ let selectedPrice = null;
 function nextPage(page) {
 
     if (page === 2 && (!selectedDate || !selectedTime)) {
-        alert("Please select a date and time first.");
+        alert("Please select a date and time first");
         return;
     }
 
     if (page === 3 && !selectedService) {
-        alert("Please select a service.");
+        alert("Please select a service");
         return;
     }
 
@@ -69,7 +69,7 @@ function createCalendar() {
 
     let firstDay = new Date(year, month, 1).getDay();
 
-    //to mak emonday first day
+    //to mak emonday first day 
     firstDay = (firstDay + 6) % 7;
 
     let daysInMonth = new Date(year, month + 1, 0).getDate();
@@ -219,7 +219,7 @@ function createTimes() {
 }
 
 
-// select the service
+// for the boxes so they can select a service
 
 function selectService(card, service, price) {
 
